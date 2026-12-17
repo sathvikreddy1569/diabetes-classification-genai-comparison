@@ -1,0 +1,7 @@
+cleaning_operation,records_affected,cells_affected,details
+Numeric parsing / format normalization,331,405,"Rows with text-formatted values normalized; includes units, quotes, decimal commas and text representations."
+Binary target standardization,220,220,Non-canonical target aliases standardized to 0/1; no unknown labels found.
+Missing-value normalization,140,148,Rows/cells containing blank or recognized missing markers after numeric parsing; retained as NaN.
+Invalid measurement handling,383,658,"Invalid values converted to NaN; per-feature counts: glucose 5, blood pressure 42, skin thickness 230, insulin 369, BMI 10, age 2."
+Duplicate observations removed,8,8,Exact duplicate rows after normalization; first occurrence retained.
+Rows retained in cleaned dataset,768,768,776 input rows minus 8 duplicate excess rows; missing values retained for later imputation.

@@ -1,0 +1,51 @@
+{
+  "source_file": "MLNN_assignment_data_2026A.xlsx",
+  "input_rows_after_header": 776,
+  "duplicate_rows_removed_after_normalization": 8,
+  "rows_retained": 768,
+  "parse_missing_by_feature_before_zero_and_range_rules": {
+    "Pregnancies": 25,
+    "Glucose": 34,
+    "BloodPressure": 21,
+    "SkinThickness": 0,
+    "Insulin": 47,
+    "BMI": 21,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 0
+  },
+  "zero_sentinels_converted_to_missing": {
+    "Glucose": 5,
+    "BloodPressure": 33,
+    "SkinThickness": 230,
+    "Insulin": 369,
+    "BMI": 10
+  },
+  "out_of_range_values_converted_to_missing": {
+    "Pregnancies": 0,
+    "Glucose": 0,
+    "BloodPressure": 9,
+    "SkinThickness": 0,
+    "Insulin": 0,
+    "BMI": 0,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 2
+  },
+  "missing_values_after_cleaning": {
+    "Pregnancies": 25,
+    "Glucose": 39,
+    "BloodPressure": 63,
+    "SkinThickness": 227,
+    "Insulin": 410,
+    "BMI": 30,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 2
+  },
+  "target_counts": {
+    "0": 500,
+    "1": 268
+  },
+  "class_proportions": {
+    "No diabetes": 0.6510416666666666,
+    "Diabetes": 0.3489583333333333
+  }
+}

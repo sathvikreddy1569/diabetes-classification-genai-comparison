@@ -1,0 +1,40 @@
+{
+  "created_utc": "2026-12-16T19:14:54+00:00",
+  "cv_folds": 5,
+  "data_file": "diabetes_cleaned.csv",
+  "data_sha256": "466bf064e18d4cb3b546b8c4125657634b27ea941df081130dd155d39ad45cfe",
+  "features": [
+    "pregnancies",
+    "glucose",
+    "blood_pressure",
+    "skin_thickness",
+    "insulin",
+    "bmi",
+    "diabetes_pedigree",
+    "age"
+  ],
+  "n_iter": 30,
+  "seed": 42,
+  "splits": {
+    "70_30": {
+      "n_test": 231,
+      "n_train": 537,
+      "test_pos_rate": 0.35064935064935066,
+      "train_pos_rate": 0.34823091247672255
+    },
+    "80_20": {
+      "n_test": 154,
+      "n_train": 614,
+      "test_pos_rate": 0.35064935064935066,
+      "train_pos_rate": 0.3485342019543974
+    }
+  },
+  "target": "outcome",
+  "versions": {
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "python": "3.12.3",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1"
+  }
+}

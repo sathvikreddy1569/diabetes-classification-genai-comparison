@@ -1,0 +1,17 @@
+model,feature,importance
+Random Forest,Pregnancies,0.048778929090166616
+Random Forest,Glucose,0.3496726055864911
+Random Forest,BloodPressure,0.04668436947340678
+Random Forest,SkinThickness,0.055376874154076126
+Random Forest,Insulin,0.09292392987612812
+Random Forest,BMI,0.18683634975339028
+Random Forest,DiabetesPedigreeFunction,0.07838157244297128
+Random Forest,Age,0.14134536962336977
+XGBoost,Pregnancies,0.09147495776414871
+XGBoost,Glucose,0.35514014959335327
+XGBoost,BloodPressure,0.04033726081252098
+XGBoost,SkinThickness,0.08764038980007172
+XGBoost,Insulin,0.08009184896945953
+XGBoost,BMI,0.15061920881271362
+XGBoost,DiabetesPedigreeFunction,0.0764089971780777
+XGBoost,Age,0.11828716844320297

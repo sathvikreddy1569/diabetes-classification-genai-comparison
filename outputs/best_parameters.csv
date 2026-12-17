@@ -1,0 +1,5 @@
+test_fraction,model,best_cv_roc_auc,best_parameters
+0.2,Random Forest,0.8350069213732004,"{""model__class_weight"": ""balanced_subsample"", ""model__max_depth"": 5, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 4, ""model__n_estimators"": 350}"
+0.2,XGBoost,0.8319905869324474,"{""model__colsample_bytree"": 1.0, ""model__learning_rate"": 0.03, ""model__max_depth"": 2, ""model__min_child_weight"": 5, ""model__n_estimators"": 350, ""model__reg_lambda"": 1, ""model__subsample"": 1.0}"
+0.3,Random Forest,0.8382422271895956,"{""model__class_weight"": null, ""model__max_depth"": 5, ""model__max_features"": ""sqrt"", ""model__min_samples_leaf"": 1, ""model__n_estimators"": 200}"
+0.3,XGBoost,0.824521438731965,"{""model__colsample_bytree"": 1.0, ""model__learning_rate"": 0.03, ""model__max_depth"": 2, ""model__min_child_weight"": 5, ""model__n_estimators"": 350, ""model__reg_lambda"": 1, ""model__subsample"": 1.0}"

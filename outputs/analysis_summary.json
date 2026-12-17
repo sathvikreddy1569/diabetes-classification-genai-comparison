@@ -1,0 +1,130 @@
+{
+  "random_state": 42,
+  "tuning": {
+    "search_iterations_per_model_per_split": 12,
+    "stratified_cv_folds": 5,
+    "selection_metric": "ROC AUC"
+  },
+  "results_by_split": [
+    {
+      "test_fraction": 0.2,
+      "train_fraction": 0.8,
+      "model": "Random Forest",
+      "accuracy": 0.7402597402597403,
+      "balanced_accuracy": 0.7488888888888889,
+      "precision": 0.6,
+      "recall_sensitivity": 0.7777777777777778,
+      "specificity": 0.72,
+      "f1": 0.6774193548387096,
+      "roc_auc": 0.8085185185185184,
+      "pr_auc_average_precision": 0.6918396502002055,
+      "best_cv_roc_auc": 0.8350069213732004,
+      "cv_train_score_mean": 0.9342477985176119,
+      "cv_test_score_std": 0.021664374161109074
+    },
+    {
+      "test_fraction": 0.2,
+      "train_fraction": 0.8,
+      "model": "XGBoost",
+      "accuracy": 0.7467532467532467,
+      "balanced_accuracy": 0.7155555555555555,
+      "precision": 0.6470588235294118,
+      "recall_sensitivity": 0.6111111111111112,
+      "specificity": 0.82,
+      "f1": 0.6285714285714286,
+      "roc_auc": 0.8172222222222222,
+      "pr_auc_average_precision": 0.7096284011435227,
+      "best_cv_roc_auc": 0.8319905869324474,
+      "cv_train_score_mean": 0.9189573345913231,
+      "cv_test_score_std": 0.021552797849893654
+    },
+    {
+      "test_fraction": 0.3,
+      "train_fraction": 0.7,
+      "model": "Random Forest",
+      "accuracy": 0.7359307359307359,
+      "balanced_accuracy": 0.6887654320987655,
+      "precision": 0.6515151515151515,
+      "recall_sensitivity": 0.5308641975308642,
+      "specificity": 0.8466666666666667,
+      "f1": 0.5850340136054422,
+      "roc_auc": 0.8176954732510288,
+      "pr_auc_average_precision": 0.7041914167624499,
+      "best_cv_roc_auc": 0.8382422271895956,
+      "cv_train_score_mean": 0.9522769574944071,
+      "cv_test_score_std": 0.03969164404874389
+    },
+    {
+      "test_fraction": 0.3,
+      "train_fraction": 0.7,
+      "model": "XGBoost",
+      "accuracy": 0.7402597402597403,
+      "balanced_accuracy": 0.6949382716049383,
+      "precision": 0.6567164179104478,
+      "recall_sensitivity": 0.5432098765432098,
+      "specificity": 0.8466666666666667,
+      "f1": 0.5945945945945946,
+      "roc_auc": 0.8258436213991771,
+      "pr_auc_average_precision": 0.7361847623705651,
+      "best_cv_roc_auc": 0.824521438731965,
+      "cv_train_score_mean": 0.9236473314157878,
+      "cv_test_score_std": 0.047357433496634516
+    }
+  ],
+  "final_80_20_classification_reports": {
+    "Random Forest": {
+      "No diabetes": {
+        "precision": 0.8571428571428571,
+        "recall": 0.72,
+        "f1-score": 0.782608695652174,
+        "support": 100.0
+      },
+      "Diabetes": {
+        "precision": 0.6,
+        "recall": 0.7777777777777778,
+        "f1-score": 0.6774193548387096,
+        "support": 54.0
+      },
+      "accuracy": 0.7402597402597403,
+      "macro avg": {
+        "precision": 0.7285714285714285,
+        "recall": 0.7488888888888889,
+        "f1-score": 0.7300140252454418,
+        "support": 154.0
+      },
+      "weighted avg": {
+        "precision": 0.7669758812615954,
+        "recall": 0.7402597402597403,
+        "f1-score": 0.7457241216006995,
+        "support": 154.0
+      }
+    },
+    "XGBoost": {
+      "No diabetes": {
+        "precision": 0.7961165048543689,
+        "recall": 0.82,
+        "f1-score": 0.8078817733990148,
+        "support": 100.0
+      },
+      "Diabetes": {
+        "precision": 0.6470588235294118,
+        "recall": 0.6111111111111112,
+        "f1-score": 0.6285714285714286,
+        "support": 54.0
+      },
+      "accuracy": 0.7467532467532467,
+      "macro avg": {
+        "precision": 0.7215876641918904,
+        "recall": 0.7155555555555555,
+        "f1-score": 0.7182266009852216,
+        "support": 154.0
+      },
+      "weighted avg": {
+        "precision": 0.743849525688475,
+        "recall": 0.7467532467532467,
+        "f1-score": 0.7450067174205105,
+        "support": 154.0
+      }
+    }
+  }
+}

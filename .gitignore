@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.github/modernize/.runtime/agent-hooks/
+MLNN_Assignment_Report.docx
+chatgpt/*.pdf
+claude/*.pdf
